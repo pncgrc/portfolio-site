@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ponciano Garcia Garrote | Full-Stack Developer | Data analyst",
-  description: "Junior full-stack developer with seven years of working with sales and stock data in retail. I build features across the whole stack, from the database to the UI.",
+  description:
+    "Junior full-stack developer with seven years of working with sales and stock data in retail. I build features across the whole stack, from the database to the UI.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -23,7 +24,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">{children}</body>
+      <body className="min-h-full flex flex-col bg-background text-foreground">
+        {children}
+      </body>
     </html>
   );
 }
