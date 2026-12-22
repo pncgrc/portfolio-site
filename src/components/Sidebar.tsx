@@ -1,45 +1,60 @@
 export default function Sidebar() {
   return (
-    <div className="lg:sticky top-0 h-screen w-1/2 flex flex-col justify-between">
-      <h1>Ponciano Garcia Garrote | Full-stack developer | Data analyst</h1>
-      <nav>
-        <li className="hover:text-accent">
-          <a href="#about">About</a>
+    <header className="flex h-screen flex-col py-6 lg:sticky lg:w-1/2 lg:justify-between">
+      <div className="top-0">
+        <h1>Ponciano Garcia Garrote</h1>
+        <p>Full-Stack Developer | Data analyst</p>
+        <p>Humanity didn't get this far by striving for the minimum.</p>
+        <nav>
+          <ul>
+            <li>
+              <a href="#about" className="hover:text-accent">
+                About
+              </a>
+            </li>
+            <li>
+              <a href="#projects" className="hover:text-accent">
+                Projects
+              </a>
+            </li>
+            <li>
+              <a href="#experience" className="hover:text-accent">
+                Experience
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <ul>
+        <li>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://github.com/pncgrc"
+            className="hover:text-accent"
+          >
+            GitHub
+          </a>
         </li>
-        <li className="hover:text-accent">
-          <a href="#projects">Projects</a>
+        <li>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.linkedin.com/in/pncn-grc"
+            className="hover:text-accent"
+          >
+            LinkedIn
+          </a>
         </li>
-        <li className="hover:text-accent">
-          <a href="#experience">Experience</a>
+        <li>
+          <a
+            href="mailto:p.garciagarrote+portfolio@gmail.com"
+            className="hover:text-accent"
+          >
+            Email
+          </a>
         </li>
-      </nav>
-      <p>
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="https://github.com/pncgrc"
-        >
-          Github
-        </a>
-      </p>
-      <p>
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="https://www.linkedin.com/in/pncn-grc"
-        >
-          LinkedIn
-        </a>
-      </p>
-      <p>
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="mailto:p.garciagarrote+portfolio@gmail.com"
-        >
-          Email
-        </a>
-      </p>
-    </div>
+      </ul>
+    </header>
   );
 }
