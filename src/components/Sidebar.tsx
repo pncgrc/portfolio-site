@@ -1,24 +1,24 @@
 export default function Sidebar() {
   return (
-    <header className="flex h-screen flex-col py-6 lg:sticky lg:w-1/2 lg:justify-between">
-      <div className="top-0">
+    <header className="flex flex-col py-6 lg:sticky lg:top-0 lg:h-screen lg:w-1/2 lg:justify-between">
+      <div>
         <h1>Ponciano Garcia Garrote</h1>
-        <p>Full-Stack Developer | Data analyst</p>
-        <p>Humanity didn't get this far by striving for the minimum.</p>
+        <p>Full-Stack Developer | Data Analyst</p>
+        <p>I build full-stack apps and understand the data behind them</p>
         <nav>
           <ul>
             <li>
-              <a href="#about" className="hover:text-accent">
+              <a href="#about" className="block hover:text-accent">
                 About
               </a>
             </li>
             <li>
-              <a href="#projects" className="hover:text-accent">
+              <a href="#projects" className="block hover:text-accent">
                 Projects
               </a>
             </li>
             <li>
-              <a href="#experience" className="hover:text-accent">
+              <a href="#experience" className="block hover:text-accent">
                 Experience
               </a>
             </li>
