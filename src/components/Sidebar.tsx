@@ -9,11 +9,13 @@ import { Mail } from "lucide-react";
 export default function Sidebar() {
   return (
     <header className="flex flex-col lg:sticky lg:top-0 lg:w-1/3 lg:self-start lg:pt-2">
-      <h1 className="text-5xl">Ponciano Garcia Garrote</h1>
+      <h1 className="text-4xl lg:text-5xl">Ponciano Garcia Garrote</h1>
       <p className="text-xl">
         Full-Stack Developer <Separator /> Data Analyst
       </p>
-      <ParagraphMuted text="I build full-stack apps and understand the data behind them" />
+      <ParagraphMuted>
+        I build full-stack apps and understand the data behind them
+      </ParagraphMuted>
       <NavLinks />
       <div className="mt-4 flex flex-wrap gap-4">
         <LinkButton href="https://github.com/pncgrc" newTab ariaLabel="GitHub">
@@ -28,7 +30,7 @@ export default function Sidebar() {
         </LinkButton>
         <LinkButton
           href="mailto:p.garciagarrote+portfolio@gmail.com"
-          ariaLabel="Contact me"
+          ariaLabel="Email me"
         >
           <Mail className="size-6" aria-hidden="true" />
         </LinkButton>

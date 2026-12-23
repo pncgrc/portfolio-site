@@ -1,7 +1,7 @@
-import { LucideIcon } from "lucide-react/types";
+import { LucideIcon } from "lucide-react";
 
 type AboutSubSectionProps = {
-  title?: string;
+  title: string;
   icon?: LucideIcon;
   children: React.ReactNode;
 };

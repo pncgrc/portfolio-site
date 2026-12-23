@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ponciano Garcia Garrote | Full-Stack Developer | Data analyst",
+  title: "Ponciano Garcia Garrote | Full-Stack Developer | Data Analyst",
   description:
     "Junior full-stack developer with seven years of working with sales and stock data in retail. I build features across the whole stack, from the database to the UI.",
 };
