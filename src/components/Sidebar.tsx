@@ -1,44 +1,36 @@
+import GitHubIcon from "@/components/icons/GitHubIcon";
+import LinkedInIcon from "@/components/icons/LinkedInIcon";
 import LinkButton from "@/components/LinkButton";
+import NavLinks from "@/components/NavLinks";
+import ParagraphMuted from "@/components/ParagraphMuted";
 import Separator from "@/components/Separator";
+import { Mail } from "lucide-react";
 
 export default function Sidebar() {
   return (
     <header className="flex flex-col lg:sticky lg:top-0 lg:w-1/3 lg:self-start lg:pt-2">
-      <h1>Ponciano Garcia Garrote</h1>
-      <p>
+      <h1 className="text-5xl">Ponciano Garcia Garrote</h1>
+      <p className="text-xl">
         Full-Stack Developer <Separator /> Data Analyst
       </p>
-      <p className="text-muted">
-        I build full-stack apps and understand the data behind them
-      </p>
-      <nav className="mt-4 text-muted">
-        <ul>
-          <li>
-            <a href="#about" className="block hover:text-accent">
-              About
-            </a>
-          </li>
-          <li>
-            <a href="#projects" className="block hover:text-accent">
-              Projects
-            </a>
-          </li>
-          <li>
-            <a href="#experience" className="block hover:text-accent">
-              Experience
-            </a>
-          </li>
-        </ul>
-      </nav>
+      <ParagraphMuted text="I build full-stack apps and understand the data behind them" />
+      <NavLinks />
       <div className="mt-4 flex flex-wrap gap-4">
-        <LinkButton href="https://github.com/pncgrc" newTab>
-          GitHub
+        <LinkButton href="https://github.com/pncgrc" newTab ariaLabel="GitHub">
+          <GitHubIcon className="size-6" aria-hidden="true" />
         </LinkButton>
-        <LinkButton href="https://www.linkedin.com/in/pncn-grc" newTab>
-          LinkedIn
+        <LinkButton
+          href="https://www.linkedin.com/in/pncn-grc"
+          newTab
+          ariaLabel="LinkedIn"
+        >
+          <LinkedInIcon className="size-6" aria-hidden="true" />
         </LinkButton>
-        <LinkButton href="mailto:p.garciagarrote+portfolio@gmail.com">
-          Contact me
+        <LinkButton
+          href="mailto:p.garciagarrote+portfolio@gmail.com"
+          ariaLabel="Contact me"
+        >
+          <Mail className="size-6" aria-hidden="true" />
         </LinkButton>
       </div>
     </header>

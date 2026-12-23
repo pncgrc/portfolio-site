@@ -5,6 +5,7 @@ import Separator from "@/components/Separator";
 import LinkButton from "@/components/LinkButton";
 import AboutSubSection from "@/components/AboutSubSection";
 import ParagraphMuted from "@/components/ParagraphMuted";
+import { FileUser, GraduationCap, Languages, Layers } from "lucide-react";
 
 const coreStack = [
   "TypeScript",
@@ -20,14 +21,14 @@ const coreStack = [
 
 export default function About() {
   return (
-    <section id="about" className="flex flex-col gap-8 lg:pt-2">
-      <h2>About</h2>
+    <section id="about" className="mt-8 flex flex-col gap-8 lg:mt-0 lg:pt-2">
+      <h2 className="text-3xl">About</h2>
       <div className="gap-4 md:flex md:items-start">
         <Image
           src={headshot}
           alt="Portrait of Ponciano Garcia Garrote"
           width={176}
-          className="shrink-0 rounded-lg"
+          className="mb-6 shrink-0 rounded-lg"
         />
         <div className="flex-1 space-y-4">
           <ParagraphMuted
@@ -54,11 +55,12 @@ export default function About() {
             keep working full stack, growing towards more data-related work."
           />
           <LinkButton href="/cv/en/Ponciano_Garcia_Garrote_CV.pdf" newTab>
+            <FileUser className="size-6" aria-hidden="true" />
             View CV
           </LinkButton>
         </div>
       </div>
-      <AboutSubSection title="Skills">
+      <AboutSubSection title="Skills" icon={Layers}>
         <ul className="flex flex-wrap gap-2">
           {coreStack.map((item) => (
             <li key={item}>
@@ -67,7 +69,7 @@ export default function About() {
           ))}
         </ul>
       </AboutSubSection>
-      <AboutSubSection title="Education">
+      <AboutSubSection title="Education" icon={GraduationCap}>
         <ParagraphMuted>
           <span className="text-foreground">
             AP Hogeschool <Separator /> Graduaat Programmeren (evening program)
@@ -77,7 +79,7 @@ export default function About() {
           all coursework and evening classes alongside full-time work
         </ParagraphMuted>
       </AboutSubSection>
-      <AboutSubSection title="Languages">
+      <AboutSubSection title="Languages" icon={Languages}>
         <ParagraphMuted
           text="Dutch and Spanish (native), English (fluent), French (intermediate),
           German (basic)"

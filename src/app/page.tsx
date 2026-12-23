@@ -7,11 +7,11 @@ export default function Home() {
       <Sidebar />
       <main className="lg:w-2/3">
         <About />
-        <section className="min-h-screen" id="projects">
-          <h2>PROJECTS</h2>
+        <section className="mt-8 min-h-screen" id="projects">
+          <h2 className="text-3xl">Projects</h2>
         </section>
-        <section className="min-h-screen" id="experience">
-          <h2>EXPERIENCE</h2>
+        <section className="mt-8 min-h-screen" id="experience">
+          <h2 className="text-3xl">Experience</h2>
         </section>
       </main>
     </div>
