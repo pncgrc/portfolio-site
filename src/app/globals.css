@@ -4,6 +4,7 @@
   --color-background: #18181b;
   --color-foreground: #e4e4e7;
   --color-accent: #9999ff;
+  --color-muted: #a1a1aa;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

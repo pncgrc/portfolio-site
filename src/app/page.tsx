@@ -1,18 +1,17 @@
+import About from "@/components/About";
 import Sidebar from "@/components/Sidebar";
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-7xl px-6 md:px-12 lg:flex lg:gap-6 lg:px-24">
+    <div className="mx-auto max-w-7xl p-6 md:px-12 lg:flex lg:gap-6">
       <Sidebar />
-      <main className="lg:w-1/2 lg:py-6">
-        <section className="min-h-screen" id="about">
-          <h2>ABOUT</h2>
+      <main className="lg:w-2/3">
+        <About />
+        <section className="mt-8 min-h-screen" id="projects">
+          <h2 className="text-3xl">Projects</h2>
         </section>
-        <section className="min-h-screen" id="projects">
-          <h2>PROJECTS</h2>
-        </section>
-        <section className="min-h-screen" id="experience">
-          <h2>EXPERIENCE</h2>
+        <section className="mt-8 min-h-screen" id="experience">
+          <h2 className="text-3xl">Experience</h2>
         </section>
       </main>
     </div>
