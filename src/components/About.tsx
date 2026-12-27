@@ -1,11 +1,12 @@
 import Image from "next/image";
 import headshot from "@/images/headshot.png";
-import Pill from "@/components/Pill";
 import Separator from "@/components/Separator";
 import LinkButton from "@/components/LinkButton";
 import AboutSubSection from "@/components/AboutSubSection";
 import ParagraphMuted from "@/components/ParagraphMuted";
 import { FileUser, GraduationCap, Languages, Layers } from "lucide-react";
+import Section from "@/components/Section";
+import PillList from "@/components/PillList";
 
 const coreStack = [
   "TypeScript",
@@ -21,16 +22,15 @@ const coreStack = [
 
 export default function About() {
   return (
-    <section id="about" className="mt-8 flex flex-col gap-8 lg:mt-0 lg:pt-2">
-      <h2 className="text-3xl">About</h2>
+    <Section id="about" title="About">
       <div className="gap-4 md:flex md:items-start">
         <Image
           src={headshot}
           alt="Portrait of Ponciano Garcia Garrote"
-          width={176}
-          className="mb-6 shrink-0 rounded-lg md:mb-0"
+          placeholder="blur"
+          className="mb-6 shrink-0 rounded-lg md:mb-0 md:w-44"
         />
-        <div className="flex-1 space-y-4">
+        <div className="flex flex-1 flex-col gap-4">
           <ParagraphMuted>
             I’m a full-stack developer from Antwerp. During my internship at
             jstack I worked on Reacher, a purpose-built CRM for a B2B
@@ -55,20 +55,18 @@ export default function About() {
             challenges each other to make the best possible product. Next step:
             keep working full stack, growing towards more data-related work.
           </ParagraphMuted>
-          <LinkButton href="/cv/en/Ponciano_Garcia_Garrote_CV.pdf" newTab>
+          <LinkButton
+            href="/cv/en/Ponciano_Garcia_Garrote_CV.pdf"
+            newTab
+            className="lg:self-start"
+          >
             <FileUser className="size-6" aria-hidden="true" />
             View CV
           </LinkButton>
         </div>
       </div>
-      <AboutSubSection title="Skills" icon={Layers}>
-        <ul className="flex flex-wrap gap-2">
-          {coreStack.map((item) => (
-            <li key={item}>
-              <Pill>{item}</Pill>
-            </li>
-          ))}
-        </ul>
+      <AboutSubSection title="Core skills" icon={Layers}>
+        <PillList skillList={coreStack} />
       </AboutSubSection>
       <AboutSubSection title="Education" icon={GraduationCap}>
         <div>
@@ -92,6 +90,6 @@ export default function About() {
           German (basic)
         </ParagraphMuted>
       </AboutSubSection>
-    </section>
+    </Section>
   );
 }
