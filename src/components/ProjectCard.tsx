@@ -32,7 +32,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <h3 className="text-xl">{project.title}</h3>
         <ParagraphMuted>{project.summary}</ParagraphMuted>
         <PillList skillList={project.stack} />
-        <div className="flex flex-col gap-4 lg:flex-row">
+        <div className="flex flex-col gap-4 md:flex-row">
           {project.links?.github && (
             <LinkButton
               href={project.links?.github}
