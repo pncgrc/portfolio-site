@@ -15,7 +15,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   const cover = project.screenshots?.[0];
 
   return (
-    <article className="relative flex flex-col overflow-hidden rounded-lg border-border bg-surface transition-shadow ease-in-out hover:shadow-lg hover:shadow-accent/40">
+    <article className="relative flex flex-col overflow-hidden rounded-lg bg-surface transition-shadow ease-in-out hover:shadow-lg hover:shadow-accent/40">
       {cover && (
         <Image
           src={cover.image}
