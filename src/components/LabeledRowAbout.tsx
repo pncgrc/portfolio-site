@@ -1,16 +1,16 @@
-import { LucideIcon } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-type AboutSubSectionProps = {
+type LabeledRowAboutProps = {
   title: string;
   icon?: LucideIcon;
   children: React.ReactNode;
 };
 
-export default function AboutSubSection({
+export default function LabeledRowAbout({
   title,
   icon: Icon,
   children,
-}: AboutSubSectionProps) {
+}: LabeledRowAboutProps) {
   return (
     <div className="gap-4 md:flex md:items-start">
       <h3 className="inline-flex min-w-44 gap-2 text-xl md:justify-end">

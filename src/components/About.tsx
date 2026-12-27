@@ -2,7 +2,7 @@ import Image from "next/image";
 import headshot from "@/images/headshot.png";
 import Separator from "@/components/Separator";
 import LinkButton from "@/components/LinkButton";
-import AboutSubSection from "@/components/AboutSubSection";
+import LabeledRowAbout from "@/components/LabeledRowAbout";
 import ParagraphMuted from "@/components/ParagraphMuted";
 import { FileUser, GraduationCap, Languages, Layers } from "lucide-react";
 import Section from "@/components/Section";
@@ -65,10 +65,10 @@ export default function About() {
           </LinkButton>
         </div>
       </div>
-      <AboutSubSection title="Core skills" icon={Layers}>
+      <LabeledRowAbout title="Core skills" icon={Layers}>
         <PillList skillList={coreStack} />
-      </AboutSubSection>
-      <AboutSubSection title="Education" icon={GraduationCap}>
+      </LabeledRowAbout>
+      <LabeledRowAbout title="Education" icon={GraduationCap}>
         <div>
           <ParagraphMuted>
             <span className="text-foreground">
@@ -83,13 +83,13 @@ export default function About() {
             full-time work
           </ParagraphMuted>
         </div>
-      </AboutSubSection>
-      <AboutSubSection title="Languages" icon={Languages}>
+      </LabeledRowAbout>
+      <LabeledRowAbout title="Languages" icon={Languages}>
         <ParagraphMuted>
           Dutch and Spanish (native), English (fluent), French (intermediate),
           German (basic)
         </ParagraphMuted>
-      </AboutSubSection>
+      </LabeledRowAbout>
     </Section>
   );
 }

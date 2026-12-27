@@ -8,7 +8,7 @@ import { Mail } from "lucide-react";
 
 export default function Sidebar() {
   return (
-    <header className="mb-6 flex flex-col lg:sticky lg:top-0 lg:mb-0 lg:w-1/3 lg:self-start">
+    <header className="mb-6 flex flex-col lg:sticky lg:top-4 lg:mb-0 lg:w-1/3 lg:self-start">
       <h1 className="text-4xl lg:text-5xl">Ponciano Garcia Garrote</h1>
       <p className="text-xl">
         Full-Stack Developer <Separator /> Data Analyst
@@ -17,20 +17,27 @@ export default function Sidebar() {
         I build full-stack apps and understand the data behind them
       </ParagraphMuted>
       <NavLinks />
-      <div className="mt-4 flex flex-wrap gap-4">
-        <LinkButton href="https://github.com/pncgrc" newTab ariaLabel="GitHub">
+      <div className="mt-4 flex gap-4">
+        <LinkButton
+          href="https://github.com/pncgrc"
+          newTab
+          ariaLabel="GitHub"
+          className="flex-1 sm:flex-none"
+        >
           <GitHubIcon className="size-6" aria-hidden="true" />
         </LinkButton>
         <LinkButton
           href="https://www.linkedin.com/in/pncn-grc"
           newTab
           ariaLabel="LinkedIn"
+          className="flex-1 sm:flex-none"
         >
           <LinkedInIcon className="size-6" aria-hidden="true" />
         </LinkButton>
         <LinkButton
           href="mailto:p.garciagarrote+portfolio@gmail.com"
           ariaLabel="Email me"
+          className="flex-1 sm:flex-none"
         >
           <Mail className="size-6" aria-hidden="true" />
         </LinkButton>
