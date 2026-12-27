@@ -1,3 +1,13 @@
+import {
+  avatarMobileAppScreenshots,
+  azureDeploymentScreenshots,
+  logimaxScreenshots,
+  myPokemonTeamScreenshots,
+  reacherScreenshots,
+  stageblogScreenshots,
+  tailtreatsScreenshots,
+  trainingDataDashboardScreenshots,
+} from "@/data/screenshots";
 import type { Project } from "@/types/project";
 
 const projects: Project[] = [
@@ -32,6 +42,7 @@ const projects: Project[] = [
       "Claude Code",
     ],
     featured: true,
+    screenshots: reacherScreenshots,
   },
   {
     slug: "logimax",
@@ -52,6 +63,7 @@ const projects: Project[] = [
       live: "https://logimax.onrender.com/",
     },
     featured: true,
+    screenshots: logimaxScreenshots,
   },
   {
     slug: "training-data-dashboard",
@@ -81,6 +93,7 @@ const projects: Project[] = [
       github: "https://github.com/pncgrc/training-data-dashboard",
     },
     featured: true,
+    screenshots: trainingDataDashboardScreenshots,
   },
   {
     slug: "kompuuter-b2b-website",
@@ -127,6 +140,7 @@ const projects: Project[] = [
       live: "https://project-webdev-ponci.onrender.com/",
     },
     featured: false,
+    screenshots: myPokemonTeamScreenshots,
   },
   {
     slug: "destiny-api",
@@ -173,6 +187,7 @@ const projects: Project[] = [
       github: "https://github.com/pncgrc/project-cloudsystemen",
     },
     featured: false,
+    screenshots: azureDeploymentScreenshots,
   },
   {
     slug: "avatar-mobile-app",
@@ -192,6 +207,7 @@ const projects: Project[] = [
       live: "https://avatar-mobile-app.vercel.app",
     },
     featured: false,
+    screenshots: avatarMobileAppScreenshots,
   },
   {
     slug: "bibl-io",
@@ -230,6 +246,7 @@ const projects: Project[] = [
       live: "https://pncgrc.github.io",
     },
     featured: false,
+    screenshots: tailtreatsScreenshots,
   },
   {
     slug: "stageblog",
@@ -255,6 +272,7 @@ const projects: Project[] = [
       live: "https://stageblog-ponci.vercel.app/",
     },
     featured: false,
+    screenshots: stageblogScreenshots,
   },
 ];
 
