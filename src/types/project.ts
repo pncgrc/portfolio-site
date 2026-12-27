@@ -1,3 +1,10 @@
+import { StaticImageData } from "next/image";
+
+export type Screenshot = {
+  image: StaticImageData;
+  alt: string;
+};
+
 export type Project = {
   slug: string;
   title: string;
@@ -10,4 +17,5 @@ export type Project = {
     live?: string;
   };
   featured: boolean;
+  screenshots?: Screenshot[];
 };

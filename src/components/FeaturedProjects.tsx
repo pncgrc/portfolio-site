@@ -1,17 +1,18 @@
+import TextLink from "@/components/TextLink";
+import ProjectList from "@/components/ProjectList";
+import Section from "@/components/Section";
 import { getFeaturedProjects } from "@/data/projects";
+import { ArrowRight } from "lucide-react";
 
 export default async function FeaturedProjects() {
   const featuredProjects = await getFeaturedProjects();
   return (
-    <section className="mt-8 min-h-screen" id="projects">
-      <h2 className="text-3xl">Projects</h2>
-      <ul>
-        {featuredProjects.map((p) => (
-          <li key={p.slug}>
-            <h3>{p.title}</h3>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <Section id="projects" title="Projects">
+      <ProjectList projects={featuredProjects} />
+      <TextLink href="#projects">
+        Check out all my projects{" "}
+        <ArrowRight className="size-6" aria-hidden="true" />
+      </TextLink>
+    </Section>
   );
 }

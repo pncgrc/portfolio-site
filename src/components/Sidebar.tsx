@@ -8,7 +8,7 @@ import { Mail } from "lucide-react";
 
 export default function Sidebar() {
   return (
-    <header className="flex flex-col lg:sticky lg:top-0 lg:w-1/3 lg:self-start lg:pt-2">
+    <header className="mb-6 flex flex-col lg:sticky lg:top-0 lg:mb-0 lg:w-1/3 lg:self-start">
       <h1 className="text-4xl lg:text-5xl">Ponciano Garcia Garrote</h1>
       <p className="text-xl">
         Full-Stack Developer <Separator /> Data Analyst

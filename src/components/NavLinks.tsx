@@ -12,7 +12,7 @@ export default function NavLinks() {
           <li key={item.id}>
             <a
               href={`#${item.id}`}
-              className="block border-l-2 border-l-transparent p-2 hover:border-l-accent hover:text-accent"
+              className="block border-l-2 border-l-transparent p-2 text-lg hover:border-l-accent hover:text-accent"
             >
               {item.label}
             </a>
