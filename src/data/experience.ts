@@ -1,12 +1,12 @@
-import type { Experience } from "@/types/experience";
+import type { ExperienceItem } from "@/types/experience";
 
-const experience: Experience[] = [
+const experience: ExperienceItem[] = [
   {
     company: "jstack",
     role: "Full-Stack Developer (Internship)",
-    location: "Kontich, Belgium (hybrid)",
-    start: "Feb 2026",
-    end: "May 2026",
+    location: "Kontich",
+    start: "2026-02",
+    end: "2026-05",
     highlights: [
       "Built a gamified sales KPI dashboard from database to UI: Fastify endpoints, Prisma and PostgreSQL queries, React and Next.js components",
       "Built an Excel export of campaign data with custom formatting for client reporting",
@@ -32,9 +32,9 @@ const experience: Experience[] = [
   {
     company: "HUGO BOSS",
     role: "Stockroom Manager",
-    location: "Antwerp, Belgium",
-    start: "Mar 2023",
-    end: "Jun 2026",
+    location: "Antwerp",
+    start: "2023-03",
+    end: "2026-06",
     highlights: [
       "First stocktake as Stock Count Lead (Nov 2023): stock loss down from 0.75% to 0.07%, audit score up from 50% to 100%",
       "Compared weekly RFID counts with SAP stock data in Excel, keeping stock accuracy above the 97% target for more than 10,000 articles",
@@ -49,23 +49,20 @@ const experience: Experience[] = [
       "Data analysis",
       "KPI reporting",
       "Inventory management",
+      "Excel",
       "Stock reconciliation",
       "Replenishment",
       "Stocktakes",
-      "Excel",
-      "PowerPoint",
-      "SAP",
       "Nedap",
       "RFID",
-      "Staff training",
     ],
   },
   {
     company: "Tommy Hilfiger",
     role: "Stock Manager",
-    location: "Antwerp, Belgium",
-    start: "Dec 2018",
-    end: "Mar 2023",
+    location: "Antwerp",
+    start: "2018-12",
+    end: "2023-03",
     highlights: [
       "Analysed product groups using sales data, stock levels and prior-year figures",
       "Prepared visual merchandising adjustments around best- and slow-sellers, balancing styling with sales",
@@ -85,6 +82,6 @@ const experience: Experience[] = [
   },
 ];
 
-export async function getExperience(): Promise<Experience[]> {
+export async function getExperience(): Promise<ExperienceItem[]> {
   return [...experience];
 }
