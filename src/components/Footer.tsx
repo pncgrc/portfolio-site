@@ -13,11 +13,7 @@ export default function Footer() {
         on-site or hybrid. I’m also open to data analyst roles, so feel free to
         email me.
       </ParagraphMuted>
-      <LinkButton
-        href={`mailto:${siteLinks.email}`}
-        ariaLabel="Email me"
-        className="flex-1 sm:flex-none lg:self-start"
-      >
+      <LinkButton href={`mailto:${siteLinks.email}`} className="lg:self-start">
         <Mail className="size-6" aria-hidden="true" />
         Say hello
       </LinkButton>

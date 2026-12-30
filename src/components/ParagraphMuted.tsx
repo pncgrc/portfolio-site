@@ -4,7 +4,7 @@ type ParagraphMutedProps = {
 };
 
 export default function ParagraphMuted({
-  className,
+  className = "",
   children,
 }: ParagraphMutedProps) {
   return <p className={`text-muted ${className}`}>{children}</p>;
