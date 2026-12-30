@@ -6,7 +6,7 @@ import {
   reacherScreenshots,
   stageblogScreenshots,
   tailtreatsScreenshots,
-  trainingDataDashboardScreenshots,
+  /*trainingDataDashboardScreenshots,*/
 } from "@/data/screenshots";
 import type { Project } from "@/types/project";
 
@@ -65,7 +65,7 @@ const projects: Project[] = [
     featured: true,
     screenshots: logimaxScreenshots,
   },
-  {
+  /*{
     slug: "training-data-dashboard",
     title: "Training Data Dashboard",
     context: "personal",
@@ -92,9 +92,9 @@ const projects: Project[] = [
     links: {
       github: "https://github.com/pncgrc/training-data-dashboard",
     },
-    featured: true,
+    featured: false,
     screenshots: trainingDataDashboardScreenshots,
-  },
+  },*/
   {
     slug: "kompuuter-b2b-website",
     title: "kompuuter.be B2B Website",
@@ -139,7 +139,7 @@ const projects: Project[] = [
       github: "https://github.com/pncgrc/my-pokemon-team-web-app",
       live: "https://project-webdev-ponci.onrender.com/",
     },
-    featured: false,
+    featured: true,
     screenshots: myPokemonTeamScreenshots,
   },
   {
