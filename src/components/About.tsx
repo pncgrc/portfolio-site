@@ -7,6 +7,7 @@ import ParagraphMuted from "@/components/ParagraphMuted";
 import { FileUser, GraduationCap, Languages, Layers } from "lucide-react";
 import Section from "@/components/Section";
 import PillList from "@/components/PillList";
+import { siteLinks } from "@/data/site";
 
 const coreStack = [
   "TypeScript",
@@ -55,11 +56,7 @@ export default function About() {
             challenges each other to make the best possible product. Next step:
             keep working full stack, growing towards more data-related work.
           </ParagraphMuted>
-          <LinkButton
-            href="/cv/en/Ponciano_Garcia_Garrote_CV.pdf"
-            newTab
-            className="lg:self-start"
-          >
+          <LinkButton href={siteLinks.cvHref} newTab className="lg:self-start">
             <FileUser className="size-6" aria-hidden="true" />
             View CV
           </LinkButton>

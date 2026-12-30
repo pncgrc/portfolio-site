@@ -7,6 +7,7 @@ import Separator from "@/components/Separator";
 import BulletList from "@/components/BulletList";
 import { getExperience } from "@/data/experience";
 import { FileUser } from "lucide-react";
+import { siteLinks } from "@/data/site";
 
 export default async function Experience() {
   const experienceData = await getExperience();
@@ -34,7 +35,7 @@ export default async function Experience() {
       </ol>
 
       <LinkButton
-        href="/cv/en/Ponciano_Garcia_Garrote_CV.pdf"
+        href={siteLinks.cvHref}
         newTab
         className="md:ml-48 md:self-start"
       >
