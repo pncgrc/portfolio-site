@@ -5,6 +5,7 @@ import NavLinks from "@/components/NavLinks";
 import ParagraphMuted from "@/components/ParagraphMuted";
 import Separator from "@/components/Separator";
 import { Mail } from "lucide-react";
+import { siteLinks } from "@/data/site";
 
 export default function Sidebar() {
   return (
@@ -19,7 +20,7 @@ export default function Sidebar() {
       <NavLinks />
       <div className="mt-4 flex gap-4">
         <LinkButton
-          href="https://github.com/pncgrc"
+          href={siteLinks.socials.github}
           newTab
           ariaLabel="GitHub"
           className="flex-1 sm:flex-none"
@@ -27,7 +28,7 @@ export default function Sidebar() {
           <GitHubIcon className="size-6" aria-hidden="true" />
         </LinkButton>
         <LinkButton
-          href="https://www.linkedin.com/in/pncn-grc"
+          href={siteLinks.socials.linkedin}
           newTab
           ariaLabel="LinkedIn"
           className="flex-1 sm:flex-none"
@@ -35,7 +36,7 @@ export default function Sidebar() {
           <LinkedInIcon className="size-6" aria-hidden="true" />
         </LinkButton>
         <LinkButton
-          href="mailto:p.garciagarrote+portfolio@gmail.com"
+          href={`mailto:${siteLinks.email}`}
           ariaLabel="Email me"
           className="flex-1 sm:flex-none"
         >
